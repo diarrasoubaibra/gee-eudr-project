@@ -1,0 +1,73 @@
+############################################
+# Python
+############################################
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+.Python
+env/
+venv/
+.venv/
+pip-wheel-metadata/
+
+############################################
+# Poetry / Pyenv
+############################################
+poetry.lock
+.python-version
+
+############################################
+# FastAPI / Uvicorn
+############################################
+*.log
+logs/
+.env
+.env.*
+
+############################################
+# Jupyter / Notebooks
+############################################
+.ipynb_checkpoints/
+
+############################################
+# GIS / GeoAI
+############################################
+*.tif
+*.tiff
+*.vrt
+*.aux.xml
+*.ovr
+*.img
+*.grd
+*.grc
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+*.gpkg
+*.kml
+*.kmz
+*.gml
+*.geojson
+*.asc
+
+############################################
+# Earth Engine / Auth
+############################################
+credentials/
+ee-credentials.json
+service-account.json
+
+############################################
+# Data (raw & outputs)
+############################################
+data/raw/
+data/interim/
+data/processed/
+data/outputs/
+!data/samples/
